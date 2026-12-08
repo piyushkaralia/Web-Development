@@ -35,22 +35,23 @@
 
 
 
-// //Insert Elements
-// //1st Example
-// //creating a new element.
+//Insert Elements
+//1st Example
+//creating a new element.
 // let newBtn=document.createElement("button");
 // console.dir(newBtn);
 // newBtn.innerText="click me";
 
 // let d=document.querySelector("#box2");
+
 // //node.append()->Adds at the end of the node(inside).
-// //d.append(newBtn);
+// d.append(newBtn);
 
 // //node.prepend(el)->Adds at the start of the node(inside).
-// //d.prepend(newBtn);
+// d.prepend(newBtn);
 
 // //node.before()->adds before the node(outside).
-// // d.before(newBtn);
+// d.before(newBtn);
 
 // //node.after()->adds after the node(outside).
 // d.after(newBtn);

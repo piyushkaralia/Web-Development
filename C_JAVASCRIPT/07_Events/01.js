@@ -1,4 +1,4 @@
-// //Event Handeling In JS
+// Event Handeling In JS
 let btn1=document.querySelector("#btn1");
 
 // btn1.onclick=()=>{
@@ -41,4 +41,4 @@ btn1.addEventListener("click",handeler4);
 
 //To Remove Event Listeners
 //The callback reference should be same to remove.
-btn1.removeEventListener("click",handeler4);
+//btn1.removeEventListener("click",handeler4);

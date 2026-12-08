@@ -56,7 +56,7 @@ for(let key in student){
 /*
 let str1="piyush";
 let str2='piyush'; 
-console.log(str[2]);
+console.log(str2[2]);
 
 //Tempelate Literals
 let specialString= `This Is A Special String`;
@@ -107,6 +107,6 @@ console.log(str9.replaceAll("lo","p"));
 
 
 
-//str.charAt(index)->returns the valur at that index
+//str.charAt(index)->returns the value at that index
 let str0="vastegonna";
 console.log(str0.charAt(3));
