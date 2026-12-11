@@ -1,10 +1,10 @@
 // //functions
 // //function parameters are local variables of funciton ->block scope.
 // //1
-// function myFunction() {
-//   console.log("my name is piyush");
-// }
-// myFunction();
+function myFunction() {
+  console.log("my name is piyush");
+}
+myFunction();
 
 // //2
 // function sum(x, y) {
